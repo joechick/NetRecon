@@ -4,7 +4,7 @@
 A Python-based network reconnaissance and security assessment tool designed to identify open TCP ports, detect HTTP services, evaluate potential security concerns, and generate structured security reports.
 
 **Author:** Jennifer Kinsey  
-**Current Version:** 0.7.0  
+**Current Version:** 1.0.0  
 **Language:** Python  
 **Dependencies:** Python Standard Library
 
@@ -269,10 +269,12 @@ Jennifer Kinsey
 - B.S. Information Technology
 - Certified Ethical Hacker (CEH)
 
-## Acknowledgments
-
-Developed as a hands-on cybersecurity and Python programming project with AI-assisted debugging, and documentation.
-
 ## License
 
-License information will be provided with the final release.
+NetRecon is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2026 Jennifer Kinsey.
+
+

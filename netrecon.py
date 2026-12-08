@@ -1,7 +1,7 @@
 
 # NetRecon - Network Security Scanner
 # Author: Jennifer Kinsey
-# Version: 0.7.0
+# Version: 1.0.0
 
 import ipaddress
 import socket
@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
-VERSION = "0.7.0"
+VERSION = "1.0.0"
 
 COMMON_SERVICES = {
     20: "FTP Data",
