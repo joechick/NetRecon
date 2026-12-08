@@ -1,0 +1,91 @@
+{
+    "tool": "NetRecon",
+    "version": "0.7.0",
+    "author": "Jennifer Kinsey",
+    "timestamp": "2026-12-08T18:15:06.837304+00:00",
+    "target": "127.0.0.1",
+    "protocol": "TCP",
+    "scan_type": "TCP Connect Scan",
+    "summary": {
+        "ports_scanned": 5,
+        "open_ports": 1,
+        "closed_ports": 4,
+        "other_results": 0,
+        "detected_services": 1,
+        "duration_seconds": 0.0045
+    },
+    "security_findings": {
+        "HIGH": 0,
+        "MEDIUM": 1,
+        "LOW": 0,
+        "INFO": 0
+    },
+    "disclaimer": "Findings are based on observed responses and common port associations. Review priorities are not confirmed vulnerability ratings. Localhost results do not establish external exposure. Unidentified services may still be active.",
+    "results": [
+        {
+            "port": 21,
+            "status": "CLOSED",
+            "service": "FTP",
+            "detection": {
+                "observed_service": "Not detected",
+                "http_status": null,
+                "server_header": null,
+                "detection_method": null
+            },
+            "assessment": null
+        },
+        {
+            "port": 22,
+            "status": "CLOSED",
+            "service": "SSH",
+            "detection": {
+                "observed_service": "Not detected",
+                "http_status": null,
+                "server_header": null,
+                "detection_method": null
+            },
+            "assessment": null
+        },
+        {
+            "port": 80,
+            "status": "CLOSED",
+            "service": "HTTP",
+            "detection": {
+                "observed_service": "Not detected",
+                "http_status": null,
+                "server_header": null,
+                "detection_method": null
+            },
+            "assessment": null
+        },
+        {
+            "port": 443,
+            "status": "CLOSED",
+            "service": "HTTPS",
+            "detection": {
+                "observed_service": "Not detected",
+                "http_status": null,
+                "server_header": null,
+                "detection_method": null
+            },
+            "assessment": null
+        },
+        {
+            "port": 8080,
+            "status": "OPEN",
+            "service": "Alternate HTTP",
+            "detection": {
+                "observed_service": "HTTP",
+                "http_status": 200,
+                "server_header": "SimpleHTTP/0.6 Python/3.14.2",
+                "detection_method": "HTTP HEAD response"
+            },
+            "assessment": {
+                "risk": "MEDIUM",
+                "concern": "An unencrypted HTTP service was observed.",
+                "recommendation": "Use HTTPS when transmitting sensitive information and review access controls.",
+                "basis": "Observed HTTP response"
+            }
+        }
+    ]
+}

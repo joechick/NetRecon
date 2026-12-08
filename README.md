@@ -148,6 +148,22 @@ Structured reports containing:
 
 Reports are automatically saved in the reports directory using timestamped filenames.
 
+
+## Sample Reports and Test Results
+
+The following files demonstrate NetRecon's functionality
+using a controlled localhost testing environment.
+
+- [Sample CSV Report](examples/sample_report.csv)
+- [Sample JSON Report](examples/sample_report.json)
+- [Automated Test Results](examples/test_results.txt)
+
+These reports demonstrate TCP port scanning, HTTP service
+detection, security assessment, and structured report
+generation without scanning external systems.
+
+
+
 ## Automated Testing
 
 NetRecon includes 23 automated tests:
